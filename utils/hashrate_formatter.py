@@ -84,5 +84,5 @@ if __name__ == "__main__":
    print(hasher.value)  # Output: 2500000000.0
 
    # 3. Format the converted value
-   formatted_value = hasher.format_hashrate()
+   formatted_value = hasher.format_hashrate(hasher.value)
    print(formatted_value)  # Output: "2.50GH/s"
